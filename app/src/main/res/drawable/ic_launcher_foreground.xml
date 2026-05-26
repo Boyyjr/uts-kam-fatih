@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bold Green Shield base -->
+    <path
+        android:fillColor="#00E676"
+        android:pathData="M54,18 L84,26 C84,54 68,74 54,84 C40,74 24,54 24,26 Z" />
+    <!-- Padlock outline crafted internally in dark obsidian grey -->
+    <path
+        android:fillColor="#0C0F12"
+        android:pathData="M54,34 C50.7,34 48,36.7 48,40 L48,46 L44,46 L44,64 L64,64 L64,46 L60,46 L60,40 C60,36.7 57.3,34 54,34 Z M54,38 C55.1,38 56,38.9 56,40 L56,46 L52,46 L52,40 C52,38.9 52.9,38 54,38 Z M54,52 C55.1,52 56,52.9 56,54 C56,55.1 54,58 54,58 L54,58 C54,58 52,55.1 52,54 C52,52.9 52.9,52 54,52 Z" />
+</vector>

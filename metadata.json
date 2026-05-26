@@ -1,0 +1,6 @@
+{
+  "name": "SecureNotes UTS",
+  "description": "Secure local notes application using modern AES encryption and classical crypto comparison for UTS Keamanan Aplikasi Mobile",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
