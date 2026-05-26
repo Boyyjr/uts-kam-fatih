@@ -1,21 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# UTS Keamanan Aplikasi Mobile - Secure Notes
 
-# Run and deploy your AI Studio app
+## 👤 Identitas Mahasiswa
+* **Nama:** Akhmad Fatih Jalaluddin Rumi
+* **NIM:** 1002240031
+* **Program Studi:** Teknologi Informasi
+* **Mata Kuliah:** Keamanan Aplikasi Mobile (TI222)
+* **Institusi:** Institut Teknologi Tangerang Selatan (ITTS)
 
-This contains everything you need to run your app locally.
+## 📱 Deskripsi Proyek
+Repositori ini berisi kode sumber (*source code*) untuk prototipe aplikasi mobile **"Secure Notes"**. Proyek ini dikembangkan sebagai pemenuhan tugas praktik Ujian Tengah Semester (UTS) mata kuliah Keamanan Aplikasi Mobile.
 
-View your app in AI Studio: https://ai.studio/apps/125c2059-b0c1-45b2-b70d-2a076d3eafc6
+Aplikasi ini dirancang untuk mendemonstrasikan penyimpanan catatan secara aman dengan mengedepankan perlindungan data lokal (*Data-at-Rest*). 
 
-## Run Locally
+**Mekanisme Keamanan Utama:**
+1. **Hashing PIN:** Mengamankan PIN masuk (*login*) pengguna menggunakan algoritma *hashing* sehingga kredensial tidak pernah tersimpan dalam bentuk *plaintext*.
+2. **Enkripsi Database:** Melindungi kerahasiaan (*confidentiality*) isi catatan menggunakan enkripsi kriptografi modern (seperti AES) sebelum dimasukkan ke dalam basis data SQLite. Hal ini mencegah kebocoran data apabila file `.db` diekstrak secara paksa dari perangkat.
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
-
-
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+## 🛠️ Cara Menjalankan
+1. *Clone* repositori ini ke komputer lokal:
+   ```bash
+   git clone https://github.com/Boyyjr/uts-kam-fatih.git
+   ```
+2. Buka folder proyek menggunakan editor kode pilihan (VS Code / Android Studio).
+3. Hubungkan perangkat fisik Android melalui kabel USB (pastikan *USB Debugging* aktif).
+4. Lakukan instalasi langsung ke perangkat menggunakan Gradle:
+   ```bash
+   ./gradlew installDebug
